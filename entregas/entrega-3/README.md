@@ -1,7 +1,14 @@
 # Entrega 3 — Informe final (55 %) + video 10 min + oral
 
-**Estado:** pendiente · checklist técnico desde la retro de Entrega 2  
+**Estado:** **ENVIADA** · sáb 28 nov 2026, 04:29 · 3 días 19 h antes del cierre · sin calificar  
 **Peso (correo Sarria 2026-10-31):** informe final **55 %** (el 70 % viejo quedó partido en AWS 15 % + final 55 %)
+
+**Tarea Intu:** [Entrega 3](https://www.icesi.edu.co/moodle/mod/assign/view.php?id=701785)  
+**Repo:** https://github.com/giovannyjb/diagnostico-hojas-cafe  
+**Video:** https://youtu.be/yqIhvc9_YVE  
+**Informe:** `Clasificación de alteraciones visibles en hojas de café mediante aprendizaje automático v3.pdf` (adjunto en Intu; comentario de Gio, 04:34)
+
+El oral sigue en la última sesión, mié 2 dic 2026, 18:00.
 
 ## Checklist Milton (Entrega 2 → final)
 

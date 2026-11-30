@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<title>Guion de sustentación · RoCoLe</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 14mm; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { font-family: Georgia, "Source Serif 4", serif; color: #18372e; font-size: 12.5px; line-height: 1.38; }
+  header { display: flex; justify-content: space-between; align-items: baseline; font-family: "Segoe UI", system-ui, sans-serif; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #386655; border-bottom: 1px solid #cdd7cb; padding-bottom: 8px; margin-bottom: 14px; }
+  h1 { font-family: "Segoe UI", system-ui, sans-serif; font-size: 32px; line-height: 1; color: #166047; margin: 0 0 4px; font-weight: 700; }
+  .role { display: flex; justify-content: space-between; gap: 16px; font-family: "Segoe UI", system-ui, sans-serif; font-size: 13px; color: #344d43; margin-bottom: 16px; }
+  .role b { font-weight: 650; }
+  article { margin: 0 0 14px; }
+  .meta { display: flex; justify-content: space-between; font-family: "Segoe UI", system-ui, sans-serif; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: #166047; font-weight: 700; }
+  h2 { font-family: "Segoe UI", system-ui, sans-serif; font-size: 15px; margin: 3px 0 6px; color: #18372e; }
+  p { margin: 0; }
+  .relay { margin-top: 8px; padding: 8px 12px; border-left: 3px solid #166047; background: #f3f7f4; font-family: "Segoe UI", system-ui, sans-serif; font-size: 12.5px; }
+  .relay b { color: #166047; }
+  section { break-before: page; }
+  section:first-of-type { break-before: auto; }
+  footer { margin-top: 8px; font-family: "Segoe UI", system-ui, sans-serif; font-size: 10px; color: #5a635e; }
+</style>
+</head>
+<body>
+<section>
+  <header><span>Proyecto Café</span><span>Guion de sustentación</span></header>
+  <h1>Gio</h1>
+  <div class="role"><b>Apertura, inventario y fotos repetidas</b><span>0:00 a 2:10</span></div>
+  <article>
+    <div class="meta"><span>Diapositiva 01</span><span>0:00 a 0:30</span></div>
+    <h2>Clasificación de alteraciones visibles en hojas de café</h2>
+    <p>Buenas tardes. Soy Giovanni Jaramillo. Con Víctor, Camilo y Dora estudiamos si el color y la textura de una fotografía permiten distinguir una hoja de café sana de una afectada. Usamos imágenes de café robusta del conjunto RoCoLe. Comparamos la foto completa, la hoja delimitada y una descripción más fina del color. Yo cuento los datos y las fotos repetidas.</p>
+  </article>
+  <article>
+    <div class="meta"><span>Diapositiva 02</span><span>0:30 a 1:10</span></div>
+    <h2>RoCoLe reúne 1.560 fotografías de hojas de café</h2>
+    <p>Partimos de 1.560 fotografías. Verificamos que todos los archivos abrían y tenían etiqueta. Había 791 sanas y 769 afectadas: tamaños parecidos. Dentro de las afectadas hay ácaro rojo y cuatro niveles de roya. Guardamos esas etiquetas para ver, más adelante, qué casos le cuestan al modelo. Trabajamos solo con RoCoLe. BRACOL cambia la especie, la forma de tomar la foto y la forma de anotar, así que no lo mezclamos.</p>
+  </article>
+  <article>
+    <div class="meta"><span>Diapositiva 03</span><span>1:10 a 2:10</span></div>
+    <h2>Encontramos 67 pares de fotografías idénticas</h2>
+    <p>Estas dos fotos tienen nombres distintos. Al comparar su huella digital, comprobamos que el contenido era idéntico. Encontramos 67 pares así. En 40 pares coincidían las etiquetas y conservamos una copia. En otros 15, ambas indicaban roya, pero discrepaban en el nivel. Revisamos esos casos con apoyo de IA generativa y registramos qué copia conservamos. En los 12 pares restantes, las etiquetas discrepaban sobre el tipo de alteración o sobre si la hoja estaba sana. Apartamos las dos copias de cada par. En total retiramos 79 archivos y quedaron 1.481 fotografías para los experimentos.</p>
+    <div class="relay"><b>Relevo a Víctor.</b> Después de retirar las copias, dos fotos distintas podían mostrar la misma hoja. Víctor explica cómo separamos las plantas.</div>
+  </article>
+  <footer>En pantalla, tu nombre va abajo a la derecha en las láminas 1, 2 y 3. Dora cierra.</footer>
+</section>
+
+<section>
+  <header><span>Proyecto Café</span><span>Guion de sustentación</span></header>
+  <h1>Víctor</h1>
+  <div class="role"><b>Partición y experimentos A y B</b><span>2:10 a 4:30</span></div>
+  <article>
+    <div class="meta"><span>Diapositiva 04</span><span>2:10 a 2:55</span></div>
+    <h2>Las dos caras de cada hoja quedaron juntas</h2>
+    <p>Aquí vemos cuatro fotografías de una planta. A la izquierda están las dos caras de una hoja y a la derecha, las dos caras de otra. Si repartiéramos las fotos al azar, podríamos entrenar con una cara y evaluar con la otra. Por eso agrupamos las fotografías por planta y unimos también los identificadores de planta relacionados por duplicados exactos. Se formaron 357 grupos. Cada grupo quedó en una sola partición. Usamos 1.037 imágenes para entrenar, 218 para validar y 226 para probar.</p>
+  </article>
+  <article>
+    <div class="meta"><span>Diapositiva 05</span><span>2:55 a 3:45</span></div>
+    <h2>Medimos el color y la textura de la imagen completa</h2>
+    <p>En el experimento A medimos la foto completa. En el mapa se aprecia que el índice de verde también responde a la vegetación del fondo. Para describir el color calculamos dos índices, ExG y NGRDI, y resumimos cada uno con su media y su desviación estándar. Para describir la textura pasamos la imagen a 32 niveles de gris y contamos qué tonos aparecían juntos en píxeles vecinos en dirección horizontal. Esa matriz, la GLCM, nos dio tres medidas: contraste, homogeneidad y energía. En total conservamos siete características. Retiramos otro índice, VARI, porque su denominador podía acercarse a cero y producir valores extremos.</p>
+  </article>
+  <article>
+    <div class="meta"><span>Diapositiva 06</span><span>3:45 a 4:30</span></div>
+    <h2>La hoja ocupa el 19 % de esta fotografía</h2>
+    <p>En el experimento B usamos la máscara de RoCoLe, que delimita la hoja. Fíjense en esta foto: la hoja que queremos clasificar ocupa apenas el 19 % del encuadre. El ExG medio era 0,26 en la foto completa y subió a 0,47 al medir el color dentro de la hoja. Para la textura usamos el rectángulo que la contiene y pusimos a cero los píxeles exteriores. Repetimos la evaluación con las mismas siete características y la misma partición.</p>
+    <div class="relay"><b>Relevo a Camilo.</b> Camilo muestra qué información de color se gana con el histograma y cómo cambió el F1.</div>
+  </article>
+</section>
+
+<section>
+  <header><span>Proyecto Café</span><span>Guion de sustentación</span></header>
+  <h1>Camilo</h1>
+  <div class="role"><b>Histograma, resultados A–C y validación</b><span>4:30 a 6:45</span></div>
+  <article>
+    <div class="meta"><span>Diapositiva 07</span><span>4:30 a 5:10</span></div>
+    <h2>El histograma conserva cómo se distribuye el color</h2>
+    <p>Dos hojas pueden tener un verde promedio parecido, aunque una tenga pequeñas zonas amarillas y la otra sea más uniforme. Por eso, en el experimento C contamos qué proporción de los píxeles de la hoja caía en cada rango de color. Así se lee este gráfico: en esta fotografía, el 94,4 % de los píxeles de la hoja cae en el tercer intervalo de matiz. Usamos ocho rangos de matiz, cuatro de saturación y cuatro de brillo. Con las siete medidas que ya teníamos, llegamos a 23 características.</p>
+  </article>
+  <article>
+    <div class="meta"><span>Diapositiva 08</span><span>5:10 a 6:00</span></div>
+    <h2>Ambos modelos mejoraron al delimitar la hoja y agregar HSV</h2>
+    <p>Aquí comparamos los modelos en las mismas 226 imágenes de prueba. Elegimos el F1 macro porque combina precisión y sensibilidad y da el mismo peso a la clase sana y a la afectada. Con Random Forest obtuvimos 0,57 en la foto completa, 0,68 con la máscara y 0,74 al agregar los histogramas de color. La regresión logística siguió la misma tendencia. En el bosque, el mayor cambio se observó al incorporar la máscara. Como consultamos esa prueba durante el desarrollo, tomamos la comparación como exploratoria.</p>
+  </article>
+  <article>
+    <div class="meta"><span>Diapositiva 09</span><span>6:00 a 6:45</span></div>
+    <h2>Evaluamos cada modelo con grupos de plantas que no había visto</h2>
+    <p>En D fijamos las 23 características de C y volvimos a evaluar usando las 1.481 imágenes. Cada fila del esquema representa una vuelta. El bloque terracota reúne los grupos reservados para evaluar. Con los otros cuatro pliegues hicimos una validación interna de tres pliegues para escoger los hiperparámetros. Luego entrenamos con la configuración elegida y predijimos el pliegue reservado. Tras cinco vueltas, cada imagen tenía una predicción hecha por un modelo que nunca había entrenado con su grupo.</p>
+    <div class="relay"><b>Relevo a Dora.</b> Dora compara los tres modelos, muestra dónde se equivocan y cierra.</div>
+  </article>
+</section>
+
+<section>
+  <header><span>Proyecto Café</span><span>Guion de sustentación</span></header>
+  <h1>Dora</h1>
+  <div class="role"><b>Modelo elegido, errores y cierre</b><span>6:45 a 9:00</span></div>
+  <article>
+    <div class="meta"><span>Diapositiva 10</span><span>6:45 a 7:25</span></div>
+    <h2>Random Forest obtuvo el mayor F1 macro medio</h2>
+    <p>Cada punto muestra el F1 macro medio de un modelo en los cinco pliegues externos. La regresión logística obtuvo 0,741; la máquina de soporte vectorial, 0,767; y Random Forest, 0,796. Elegimos Random Forest porque alcanzó la mayor media observada. Para ese modelo, el intervalo aproximado del 95 % fue de 0,778 a 0,814. Para entender qué significa ese desempeño al clasificar una hoja, revisamos las imágenes en las que se equivocó.</p>
+  </article>
+  <article>
+    <div class="meta"><span>Diapositiva 11</span><span>7:25 a 8:20</span></div>
+    <h2>Una de cada tres imágenes con roya leve se clasificó como sana</h2>
+    <p>Estas dos imágenes pertenecen al mismo pliegue y ambas tienen la etiqueta original de roya nivel 1. El modelo clasificó la de la izquierda como afectada y la de la derecha como sana. Esa segunda imagen es un falso negativo. Entre las 333 imágenes con roya leve, el modelo detectó 224 y pasó por alto 109. Esos 109 casos representan el 73,2 % de los 149 falsos negativos. Una posible explicación es que las lesiones leves aporten poco a las medidas globales de color y textura. Como las máscaras delimitan la hoja completa, quedó pendiente comprobar esa hipótesis midiendo las lesiones.</p>
+  </article>
+  <article>
+    <div class="meta"><span>Diapositiva 12</span><span>8:20 a 9:00</span></div>
+    <h2>La principal dificultad fue detectar la roya leve</h2>
+    <p>Para cerrar: Random Forest, con color y textura de la hoja delimitada, llegó a un F1 macro medio de 0,796. Lo más difícil fue la roya leve: varias de esas hojas pasaron como sanas. Para probar el mismo flujo en campo faltan la máscara de cada hoja nueva y plantas que el modelo no haya visto. Muchas gracias.</p>
+  </article>
+</section>
+</body>
+</html>

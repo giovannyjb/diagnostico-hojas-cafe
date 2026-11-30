@@ -20,7 +20,13 @@ CSS = """
 .atlas .rust {color:#a34430}
 .atlas .under {border-top:2px solid #cdd7cb;padding-top:22px;margin-top:26px}
 .atlas .small {font-size:27px;color:#41584e;line-height:1.3}
-.atlas .footnote {border-top:2px solid #cdd7cb;padding-top:16px;font-size:25px;color:#40584c;display:flex;align-items:center;min-height:56px}
+.atlas .footnote {border-top:2px solid #cdd7cb;padding-top:16px;font-size:25px;color:#40584c;display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:56px}
+.atlas .footnote .note {flex:1;min-width:0}
+.atlas .who {flex:none;font-size:28px;font-weight:700;color:#166047;letter-spacing:-.02em;white-space:nowrap}
+.atlas .crew {display:flex;gap:28px;border-top:2px solid #cdd7cb;padding-top:18px}
+.atlas .crew div {flex:1;min-width:0}
+.atlas .crew b {display:block;font-size:28px;font-weight:700;color:#166047;letter-spacing:-.02em}
+.atlas .crew span {display:block;margin-top:4px;font-size:22px;color:#41584e;line-height:1.25}
 .atlas img {display:block;width:100%;height:auto;max-height:590px;object-fit:contain}
 .atlas .art {max-height:670px}
 .atlas .photo-real {width:100%;height:auto}
@@ -121,13 +127,37 @@ def foldmap():
         out.extend(f'<span class="unit {"out" if j==i else ""}"></span>' for j in range(5))
     return ''.join(out)+'</div>'
 
+# Quien expone cada lámina. Gio abre con el inventario y los 67 pares. Dora cierra.
+SPEAKERS = [
+    "Giovanni Jaramillo",
+    "Giovanni Jaramillo",
+    "Giovanni Jaramillo",
+    "Víctor Hurtado",
+    "Víctor Hurtado",
+    "Víctor Hurtado",
+    "Camilo Ocampo",
+    "Camilo Ocampo",
+    "Camilo Ocampo",
+    "Dora Valencia",
+    "Dora Valencia",
+    "Dora Valencia",
+]
+
 def build(scene):
     slides=[]
     def add(k,title,body,foot):
         i=len(slides)
-        content=f'<article class="atlas"><div class="ey">{k}</div><h2>{title}</h2>{body}<div class="footnote">{foot}</div></article>'
+        content=f'<article class="atlas"><div class="ey">{k}</div><h2>{title}</h2>{body}<div class="footnote"><span class="note">{foot}</span><span class="who">{SPEAKERS[i]}</span></div></article>'
         slides.append(scene(f's{i+1:02}',TIMES[i],TIMES[i+1]-TIMES[i],title,content))
-    slides.append(scene("s01",0,30,"Portada",'<article class="atlas"><div class="ey">Proyecto Café</div>'+cols('<h1>Clasificación de alteraciones visibles en hojas de café</h1><p class="copy sp">Evaluamos si el color y la textura permiten distinguir hojas sanas y afectadas en fotografías de RoCoLe.</p>',image("captura-cafe.webp","Ilustración de una investigadora fotografiando un cafeto",True),"col narrow","col wide")+'<div class="footnote">Gio, Víctor, Camilo y Dora</div></article>'))
+    crew = (
+        '<div class="crew">'
+        '<div><b>Giovanni Jaramillo</b><span>Diapositivas 1, 2 y 3</span></div>'
+        '<div><b>Víctor Hurtado</b><span>Diapositivas 4, 5 y 6</span></div>'
+        '<div><b>Camilo Ocampo</b><span>Diapositivas 7, 8 y 9</span></div>'
+        '<div><b>Dora Valencia</b><span>Diapositivas 10, 11 y 12</span></div>'
+        '</div>'
+    )
+    slides.append(scene("s01",0,30,"Portada",'<article class="atlas"><div class="ey">Proyecto Café</div>'+cols('<h1>Clasificación de alteraciones visibles en hojas de café</h1><p class="copy sp">Evaluamos si el color y la textura permiten distinguir hojas sanas y afectadas en fotografías de RoCoLe.</p>',image("captura-cafe.webp","Ilustración de una investigadora fotografiando un cafeto",True),"col narrow","col wide")+crew+'</article>'))
     add("Inventario original","RoCoLe reúne 1.560 fotografías de hojas de café",
         cols('<div class="pair">'+fig("C1P1H1.jpg","Hoja sana")+fig("C1P1H2.jpg","Hoja afectada")+'</div>'+bar([791,769],["#166047","#ae583c"])+'<div class="pillfree"><span><b>791</b>imágenes sanas</span><span><b>769</b>imágenes afectadas</span></div>',
              '<p class="copy">Las dos clases están casi equilibradas.</p><p class="body under">La clase afectada reúne casos de ácaro rojo y cuatro niveles de roya.</p>'),

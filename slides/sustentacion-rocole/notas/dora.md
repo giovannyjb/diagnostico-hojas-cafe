@@ -1,5 +1,7 @@
 # Notas de voz · Dora · 6:45–9:00
 
+Ella cierra. Gio no vuelve al final.
+
 ## 10 · Resultados D · 6:45–7:25
 
 La logística aporta una referencia lineal. SVM permitió probar fronteras lineales y curvas. Random Forest combina árboles que pueden captar interacciones entre características. Elegimos el bosque por su mayor media observada. Los intervalos son aproximados.
@@ -10,4 +12,4 @@ La salida del modelo sigue siendo sana o afectada. Usamos la etiqueta original p
 
 ## 12 · Cierre · 8:20–9:00
 
-Entregamos un inventario depurado y cuadernos que permiten rastrear la predicción de cada imagen. La combinación de máscara, color y textura dio el mejor resultado entre las configuraciones exploradas, y la roya leve concentró la mayoría de los falsos negativos. Para evaluar este flujo en campo habría que obtener la máscara de cada fotografía nueva y probarlo con plantas externas.
+Para cerrar: Random Forest, con color y textura de la hoja delimitada, llegó a un F1 macro medio de 0,796. Lo más difícil fue la roya leve: varias de esas hojas pasaron como sanas. Para probar el mismo flujo en campo faltan la máscara de cada hoja nueva y plantas que el modelo no haya visto. Muchas gracias.

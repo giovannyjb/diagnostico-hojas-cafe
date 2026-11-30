@@ -11,3 +11,5 @@ ExG y NGRDI miden el predominio del verde de dos maneras. Para cada índice guar
 ## 06 · Experimento B · 3:45–4:30
 
 El 19 % corresponde a esta fotografía. El color se calculó sobre los píxeles de hoja. Para GLCM se usó el rectángulo que la contiene y se puso a cero el exterior, de modo que el borde aún puede influir en la textura. Una vez delimitada la hoja, quisimos saber qué información de color se perdía al quedarnos con un promedio.
+
+Relevo: Camilo muestra el histograma y cómo cambió el F1.

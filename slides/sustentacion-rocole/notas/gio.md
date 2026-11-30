@@ -1,13 +1,17 @@
 # Notas de voz · Gio · 0:00–2:10
 
+Abre con los datos y explica los 67 pares. Dora cierra.
+
 ## 01 · Portada · 0:00–0:30
 
-Queríamos evaluar si el color y la textura de una fotografía permiten distinguir hojas sanas de hojas con alteraciones visibles. Para comprobarlo, cambiamos la manera de representar la imagen y medimos qué efecto tuvo en la clasificación.
+Buenas tardes. Soy Giovanni Jaramillo. Con Víctor, Camilo y Dora estudiamos si el color y la textura de una fotografía permiten distinguir una hoja de café sana de una afectada. Usamos imágenes de café robusta del conjunto RoCoLe. Comparamos la foto completa, la hoja delimitada y una descripción más fina del color. Yo cuento los datos y las fotos repetidas.
 
 ## 02 · Inventario · 0:30–1:10
 
-Verificamos que los 1.560 archivos abrían y tenían etiquetas. Elegimos RoCoLe para mantener una misma especie, unas condiciones de captura y un esquema de anotación comparables. Todos los nombres eran distintos. Al comparar el contenido encontramos fotografías repetidas.
+Partimos de 1.560 fotografías. Verificamos que todos los archivos abrían y tenían etiqueta. Había 791 sanas y 769 afectadas: tamaños parecidos. Dentro de las afectadas hay ácaro rojo y cuatro niveles de roya. Guardamos esas etiquetas para ver, más adelante, qué casos le cuestan al modelo. Trabajamos solo con RoCoLe. BRACOL cambia la especie, la forma de tomar la foto y la forma de anotar, así que no lo mezclamos. Al comparar el contenido encontramos fotografías repetidas.
 
 ## 03 · Limpieza · 1:10–2:10
 
-Los duplicados se identificaron comparando la huella digital del contenido: 67 pares idénticos con nombres distintos. En 55 pares conservamos una copia. En los 15 de severidad, ambas ya coincidían en la clase binaria afectada; la decisión de nivel se documentó con revisión visual asistida por IA. En 12 pares apartamos ambas copias. Por eso 67 pares dieron 79 retiros. Después de retirar las copias exactas todavía quedaba otra relación importante: dos fotos diferentes podían mostrar la misma hoja.
+Estas dos fotos tienen nombres distintos. Al comparar su huella digital, el contenido era idéntico. Encontramos 67 pares así. En 40 pares coincidían las etiquetas y conservamos una copia. En otros 15, ambas indicaban roya, pero discrepaban en el nivel. Revisamos esos casos con apoyo de IA generativa y registramos qué copia conservamos. En los 12 pares restantes, las etiquetas discrepaban. Apartamos las dos copias de cada par. En total retiramos 79 archivos y quedaron 1.481 fotografías.
+
+Relevo: Víctor explica cómo separamos las plantas.

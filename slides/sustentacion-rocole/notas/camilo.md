@@ -11,3 +11,5 @@ Calculamos el F1 de cada clase a partir de su precisión y sensibilidad, y luego
 ## 09 · Validación cruzada · 6:00–6:45
 
 D mantuvo las 23 características de C, utilizó las 1.481 imágenes y comparó tres modelos. Por eso el 0,74 de C y el resultado de D corresponden a protocolos distintos.
+
+Relevo: Dora presenta el modelo elegido, los errores y el cierre.

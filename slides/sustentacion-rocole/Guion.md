@@ -2,12 +2,14 @@
 
 Guion de producción para el video final · 12 diapositivas · duración propuesta de 9 minutos, incluidas las pausas para leer figuras. El reparto es para la exposición. Cada integrante presenta tres diapositivas.
 
-| Tiempo | Voz propuesta | Diapositivas | Pregunta que resuelve |
+| Tiempo | Voz | Diapositivas | Pregunta que resuelve |
 |---|---|---|---|
-| 0:00–2:10 | Gio | 1–3 | ¿Qué se quiere predecir y con qué datos? |
+| 0:00–2:10 | Gio | 1–3 | ¿Qué se quiere predecir, con qué datos y qué fotos sobraban? |
 | 2:10–4:30 | Víctor | 4–6 | ¿Cómo evitamos la fuga y qué medimos en cada fotografía? |
 | 4:30–6:45 | Camilo | 7–9 | ¿Qué cambió el desempeño y cómo lo validamos? |
-| 6:45–9:00 | Dora | 10–12 | ¿Qué modelo funcionó mejor y dónde se equivoca? |
+| 6:45–9:00 | Dora | 10–12 | ¿Qué modelo funcionó mejor, dónde se equivoca y qué no podemos afirmar? |
+
+Gio abre con el inventario y explica los 67 pares. Dora cierra, porque acaba de mostrar el resultado y los errores. En la 2, Gio dice en una frase por qué no entra BRACOL.
 
 ## 01 · Clasificación de alteraciones visibles en hojas de café
 
@@ -18,7 +20,7 @@ Entrada: fotografía de una hoja de café robusta. Salida: sana o afectada.
 
 **Voz · Gio · 0:00–0:30**
 
-“Cuando un caficultor ve un cambio en una hoja, una primera pregunta es si hay una alteración visible que amerite revisión. Tomamos esa pregunta como una tarea de clasificación binaria. Trabajamos con fotografías de RoCoLe y comparamos tres maneras de representar la misma hoja. Al final vamos a mostrar qué modelo distinguió mejor las dos clases y qué tipo de afectación se le escapó con mayor frecuencia.”
+“Buenas tardes. Soy Giovanni Jaramillo. Con Víctor, Camilo y Dora estudiamos si el color y la textura de una fotografía permiten distinguir una hoja de café sana de una afectada. Usamos imágenes de café robusta del conjunto RoCoLe. Comparamos la foto completa, la hoja delimitada y una descripción más fina del color. Yo cuento los datos y las fotos repetidas.”
 
 **Visual.** Dos fotografías del inventario, lado a lado, rotuladas con la etiqueta de referencia. Usar `C1P1H1.jpg` y `C1P1H2.jpg`. Mantener los colores originales.
 
@@ -32,7 +34,7 @@ Una observación corresponde a una fotografía. Una hoja puede aparecer por amba
 
 **Voz · Gio · 0:30–1:10**
 
-“Comprobamos que los 1.560 archivos abrían y tenían nombre y etiquetas. Las dos clases estaban casi equilibradas, pero la composición de la clase afectada era desigual. Antes de depurar había 344 fotografías con roya nivel 1 y solo 30 con nivel 4. Conservamos las etiquetas originales para revisar los errores más adelante. Concentramos el estudio en RoCoLe porque BRACOL cambia la especie de café, las condiciones de captura y la anotación.”
+“Partimos de 1.560 fotografías. Verificamos que todos los archivos abrían y tenían etiqueta. Había 791 sanas y 769 afectadas: tamaños parecidos. Dentro de las afectadas hay ácaro rojo y cuatro niveles de roya. Guardamos esas etiquetas para ver, más adelante, qué casos le cuestan al modelo. Trabajamos solo con RoCoLe. BRACOL cambia la especie, la forma de tomar la foto y la forma de anotar, así que no lo mezclamos. Al comparar el contenido encontramos fotografías repetidas.”
 
 **Visual.** Dos barras con conteos directos. En la segunda, mostrar al hacer una pausa el desglose original: ácaro 167, roya 1: 344, roya 2: 166, roya 3: 62, roya 4: 30. Pie: “Inventario original, antes de depurar”.
 
@@ -189,7 +191,7 @@ Cada fotografía recibió una predicción fuera de su pliegue de entrenamiento.
 
 **Voz · Dora · 8:20–9:00**
 
-“El proyecto deja un inventario depurado, un protocolo por grupos de planta y un registro que permite reconstruir cada acierto y cada error. En RoCoLe, la mejor configuración distinguió hojas sanas de afectadas con un F1 macro medio de 0,796. El resultado más importante para interpretar su uso es que cerca de una de cada tres imágenes con roya leve pasó como sana. Para evaluar el mismo flujo con fotografías nuevas habría que obtener la máscara de cada hoja y probarlo con plantas externas. Esa es la frontera entre lo que demostramos en el proyecto y una aplicación en campo.”
+“Para cerrar: Random Forest, con color y textura de la hoja delimitada, llegó a un F1 macro medio de 0,796. Lo más difícil fue la roya leve: varias de esas hojas pasaron como sanas. Para probar el mismo flujo en campo faltan la máscara de cada hoja nueva y plantas que el modelo no haya visto. Muchas gracias.”
 
 **Visual.** Extracto real de las dos filas de predicción de la diapositiva 11. Mostrar archivo, pliegue, referencia y predicción. Cerrar con los cuatro nombres y el título del proyecto. Fuente: cuadernos 05 y 06 del experimento D.
 

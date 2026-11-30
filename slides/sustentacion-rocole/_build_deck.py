@@ -8,16 +8,20 @@ OUT = Path(__file__).parent / "composition" / "index.html"
 NOTES = {
     "s01": (
         "Gio\n\n"
-        "Queríamos evaluar si el color y la textura de una fotografía permiten distinguir "
-        "hojas sanas de hojas con alteraciones visibles. Para comprobarlo, cambiamos la "
-        "manera de representar la imagen y medimos qué efecto tuvo en la clasificación."
+        "Buenas tardes. Soy Giovanni Jaramillo. Con Víctor, Camilo y Dora estudiamos si "
+        "el color y la textura de una fotografía permiten distinguir una hoja de café sana "
+        "de una afectada. Usamos imágenes de café robusta del conjunto RoCoLe. Comparamos "
+        "la foto completa, la hoja delimitada y una descripción más fina del color. "
+        "Yo cuento los datos y las fotos repetidas."
     ),
     "s02": (
         "Gio\n\n"
-        "Verificamos que los 1.560 archivos abrían y tenían etiquetas. Elegimos RoCoLe "
-        "para mantener una misma especie, unas condiciones de captura y un esquema de "
-        "anotación comparables. Todos los nombres eran distintos. Al comparar el contenido "
-        "encontramos fotografías repetidas."
+        "Partimos de 1.560 fotografías. Verificamos que todos los archivos abrían y tenían "
+        "etiqueta. Había 791 sanas y 769 afectadas: tamaños parecidos. Dentro de las "
+        "afectadas hay ácaro rojo y cuatro niveles de roya. Guardamos esas etiquetas para "
+        "ver, más adelante, qué casos le cuestan al modelo. Trabajamos solo con RoCoLe. "
+        "BRACOL cambia la especie, la forma de tomar la foto y la forma de anotar, así que "
+        "no lo mezclamos. Al comparar el contenido encontramos fotografías repetidas."
     ),
     "s03": (
         "Gio\n\n"
@@ -89,12 +93,11 @@ NOTES = {
     ),
     "s12": (
         "Dora\n\n"
-        "Entregamos un inventario depurado y cuadernos que permiten rastrear la "
-        "predicción de cada imagen. La combinación de máscara, color y textura dio el "
-        "mejor resultado entre las configuraciones exploradas, y la roya leve "
-        "concentró la mayoría de los falsos negativos. Para evaluar este flujo en "
-        "campo habría que obtener la máscara de cada fotografía nueva y probarlo con "
-        "plantas externas."
+        "Para cerrar: Random Forest, con color y textura de la "
+        "hoja delimitada, llegó a un F1 macro medio de 0,796. Lo más difícil fue la "
+        "roya leve: varias de esas hojas pasaron como sanas. Para probar el mismo flujo "
+        "en campo faltan la máscara de cada hoja nueva y plantas que el modelo no haya "
+        "visto. Muchas gracias."
     ),
     "r1": "Respaldo · Espacio de búsqueda de hiperparámetros por modelo.",
     "r2": "Respaldo · Matriz Random Forest en D: [[605, 153], [149, 574]].",
@@ -135,6 +138,21 @@ html = f'''<!doctype html>
   font-family: "Source Serif 4";
   font-weight: 600;
   src: url("assets/fonts/source-serif-4-latin-600-normal.woff2") format("woff2");
+}}
+@font-face {{
+  font-family: "Poppins";
+  font-weight: 400;
+  src: url("assets/fonts/poppins-latin-400-normal.woff2") format("woff2");
+}}
+@font-face {{
+  font-family: "Poppins";
+  font-weight: 600;
+  src: url("assets/fonts/poppins-latin-600-normal.woff2") format("woff2");
+}}
+@font-face {{
+  font-family: "Poppins";
+  font-weight: 700;
+  src: url("assets/fonts/poppins-latin-700-normal.woff2") format("woff2");
 }}
 :root {{
   --bg: #FAF9F5;
@@ -315,7 +333,7 @@ html += '''
   tl.to("#mask-reveal", {opacity:1, duration:0.8}, 232);
   const reveals = [
     ["#s02 .pillfree", 40], ["#s03 .rust", 94],
-    ["#s04 .footnote", 155], ["#s07 .caption", 280],
+    ["#s04 .footnote .note", 155], ["#s07 .caption", 280],
     ["#s08 .numlg", 330], ["#s10 .numlg", 418],
     ["#s11 figcaption", 459], ["#s12 .under", 515]
   ];
